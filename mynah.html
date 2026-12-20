@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mynah's privacy policy: what the Marathi learning app collects, why, and how to delete your account."
+    />
+    <title>Privacy Policy · Mynah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Mynah's own colours on the shared layout. */
+      :root {
+        --ink: #17312b;
+        --muted: #50685f;
+        --line: #eadfcb;
+        --paper: #fbf6ec;
+        --mint: #ddf0e8;
+        --teal: #0f6b54;
+        --orange: #ffb627;
+      }
+      .brand-emoji { font-size: 24px; line-height: 1; }
+      .steps { margin: 24px 0 0; padding-left: 22px; color: #4d5b5c; }
+      .steps li { margin-bottom: 10px; }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Mynah privacy policy home">
+        <span class="brand-emoji" aria-hidden="true">🐦</span>
+        <span>Mynah</span>
+      </a>
+      <span class="header-label">Privacy Center</span>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow"><span></span> Our commitment to you</p>
+        <h1 id="page-title">Learn Marathi,<br /><em>keep your privacy.</em></h1>
+        <p class="intro">
+          Mynah collects only what it needs to save your progress, keep your
+          streak and let you learn with friends. No ads, no selling of data.
+        </p>
+        <p class="updated">Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
+      </section>
+
+      <div class="layout">
+        <aside class="sidebar" aria-label="Policy sections">
+          <p>On this page</p>
+          <nav>
+            <a href="#collect">What we collect</a>
+            <a href="#use">How we use it</a>
+            <a href="#friends">Friends</a>
+            <a href="#services">Services we use</a>
+            <a href="#not-collect">What we don't do</a>
+            <a href="#delete-account">Delete your account</a>
+            <a href="#security">Security</a>
+            <a href="#children">Children's privacy</a>
+            <a href="#changes">Changes to this policy</a>
+            <a href="#contact">Contact us</a>
+          </nav>
+        </aside>
+
+        <article class="policy">
+          <p class="lead">
+            This Privacy Policy explains how Mynah (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or
+            &ldquo;our&rdquo;) handles your information when you use the Mynah mobile
+            app for learning Marathi (the &ldquo;App&rdquo;).
+          </p>
+
+          <section id="collect">
+            <p class="section-number">01</p>
+            <h2>What we collect</h2>
+            <div class="callout">
+              <strong>You can learn without an account.</strong>
+              <span>As a guest, your progress stays only on your phone and nothing is sent to us.</span>
+            </div>
+            <p>If you create an account, we store:</p>
+            <dl>
+              <div>
+                <dt>Account details</dt>
+                <dd>If you sign in with Google: your name, email address and profile picture link from your Google account. If you sign in with your phone: your phone number.</dd>
+              </div>
+              <div>
+                <dt>Learning progress</dt>
+                <dd>Lessons completed, scores, mistakes, time spent, XP, streaks, your daily goal, how well you know each word, and your timezone (so your streak follows your own day).</dd>
+              </div>
+              <div>
+                <dt>Friends</dt>
+                <dd>Your friend code, the friends you add, shared weekly goals, and nudges you send or receive.</dd>
+              </div>
+              <div>
+                <dt>Notification token</dt>
+                <dd>If you allow notifications, a token that lets us send reminders and nudges to your phone. It is removed when you sign out.</dd>
+              </div>
+              <div>
+                <dt>Sign-in protection</dt>
+                <dd>When you request a phone code, we store a one-way hash of your number and your IP address to stop abuse, such as too many code requests.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section id="use">
+            <p class="section-number">02</p>
+            <h2>How we use it</h2>
+            <p>Only to run the App:</p>
+            <ul class="steps">
+              <li>Save your progress and sync it across your devices.</li>
+              <li>Calculate XP, streaks and the weekly friends leaderboard.</li>
+              <li>Send a daily streak reminder at 8 pm your time and nudges from friends, if you allow notifications. You can turn them off anytime in your phone's settings.</li>
+              <li>Keep sign-in secure.</li>
+            </ul>
+          </section>
+
+          <section id="friends">
+            <p class="section-number">03</p>
+            <h2>What friends can see</h2>
+            <p>Only people you add with your friend code (or who you add with theirs) are your friends. They can see your name, streak, this week's XP, whether you met today's goal and your shared weekly goal. They never see your email address or phone number.</p>
+          </section>
+
+          <section id="services">
+            <p class="section-number">04</p>
+            <h2>Services we use</h2>
+            <dl>
+              <div>
+                <dt>Supabase</dt>
+                <dd>Hosts your account and learning data (servers in Singapore) and the lesson audio.</dd>
+              </div>
+              <div>
+                <dt>Google Sign-In</dt>
+                <dd>Used if you choose to sign in with Google.</dd>
+              </div>
+              <div>
+                <dt>Message Central</dt>
+                <dd>Sends the SMS code if you sign in with your phone. It receives your phone number for that purpose only.</dd>
+              </div>
+              <div>
+                <dt>Firebase Cloud Messaging (Google)</dt>
+                <dd>Delivers notifications to your phone.</dd>
+              </div>
+            </dl>
+            <p>Lesson audio is recorded in advance and downloaded to your phone. If a clip is missing, your phone's own text-to-speech voice reads the word on the device.</p>
+          </section>
+
+          <section id="not-collect">
+            <p class="section-number">05</p>
+            <h2>What we don't do</h2>
+            <ul class="no-collect-list">
+              <li>We don't show ads or use advertising trackers.</li>
+              <li>We don't sell or rent your data to anyone.</li>
+              <li>We don't access your contacts, photos, microphone or location.</li>
+            </ul>
+          </section>
+
+          <section id="delete-account">
+            <p class="section-number">06</p>
+            <h2>Delete your account</h2>
+            <p><strong>In the app:</strong></p>
+            <ol class="steps">
+              <li>Open Mynah and go to the <strong>Profile</strong> tab.</li>
+              <li>Tap <strong>Delete account</strong> and confirm.</li>
+            </ol>
+            <p><strong>Without the app:</strong> email us from the address you signed in with (or tell us the phone number you used) at the address under <a href="#contact">Contact us</a>, with the subject &ldquo;Delete my Mynah account&rdquo;. We will delete it within 7 days.</p>
+            <div class="callout">
+              <strong>What happens after deletion</strong>
+              <span>Your account is hidden immediately. If you sign in again within 30 days, it is restored. After 30 days, your account, progress, streaks, friends, nudges and notification tokens are permanently deleted.</span>
+            </div>
+          </section>
+
+          <section id="security">
+            <p class="section-number">07</p>
+            <h2>Security</h2>
+            <p>All data travels over encrypted connections (HTTPS). Each account can only read its own data, and friends see only the summary above. Sign-in codes are checked by the provider and never stored by us.</p>
+          </section>
+
+          <section id="children">
+            <p class="section-number">08</p>
+            <h2>Children's privacy</h2>
+            <p>Mynah is not directed at children under 13, and we do not knowingly collect personal information from them. If you are a parent or guardian and believe your child has created an account, contact us and we will delete it.</p>
+          </section>
+
+          <section id="changes">
+            <p class="section-number">09</p>
+            <h2>Changes to this privacy policy</h2>
+            <p>We may update this policy from time to time. We will post the new version on this page and update the &ldquo;Last updated&rdquo; date.</p>
+          </section>
+
+          <section id="contact" class="contact-section">
+            <p class="section-number">10</p>
+            <h2>Contact us</h2>
+            <p>For questions about your privacy or to delete your account, write to:</p>
+            <a class="email-link" href="mailto:aniruddha662003@gmail.com?subject=Mynah%20privacy">aniruddha662003@gmail.com <span>↗</span></a>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer><span>© 2026 Mynah</span><span>Made with privacy in mind.</span></footer>
+  </body>
+</html>
